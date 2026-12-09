@@ -135,8 +135,6 @@ uvicorn main:app --reload --port 8000
 
 Check it at <http://localhost:8000/health> (should return `{"status":"ok"}`) and the interactive API docs at <http://localhost:8000/docs>.
 
-> If you skip `prefetch.py`, the first simulation request downloads the data instead.
-
 ### 2. Frontend
 
 ```bash
