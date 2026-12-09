@@ -1,0 +1,11 @@
+{
+  "model": "XGBoost",
+  "trained_on": "DoorDash ETA dataset",
+  "target": "friction = delivery time - driving estimate",
+  "n_train": 137721,
+  "n_test": 28000,
+  "test_mae_min": 10.57,
+  "baseline_mae_min": 13.6,
+  "test_rmse_min": 14.75,
+  "test_r2": 0.354
+}
