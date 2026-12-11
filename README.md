@@ -1,5 +1,7 @@
 # Predictive Fleet Dispatch Simulator
 
+> **Documentation & Reports:** The full technical documentation ([`DOCUMENTATION.md`](docs/DOCUMENTATION.md)), the market readiness analysis report ([`MARKET_READINESS_REPORT.md`](docs/MARKET_READINESS_REPORT.md)), and the project proposals ([`Project Proposal Predictive Fleet Dispatch & Routing Optimization.pdf`](docs/Project%20Proposal%20Predictive%20Fleet%20Dispatch%20%26%20Routing%20Optimization.pdf)) are located in the [`docs/`](docs/) directory.
+
 An interactive demonstrator that compares two courier-dispatch policies on the **real street network and real
 restaurants of Mansoura, Egypt**:
 
